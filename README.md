@@ -1,7 +1,6 @@
-# Wrannaman The Book
+# Wrannaman
 
 [![GitHub contributors](https://img.shields.io/github/contributors/Naereen/StrapDown.js.svg)](https://github.com/wrannaman/wrannaman/graphs/contributors/)
-
 
 ## An open source sci-fi novel
 
@@ -9,43 +8,33 @@ Hi, I'm Andrew, CTO of a startup in LA. I'm @wrannaman most places on the intern
 
 [Get a new chapter emailed every day until launch!](https://wrannaman.substack.com)
 
-[The Wrannaman Book](https://github.com/wrannaman/wrannaman)
-
 [![Wrannaman](https://s3.us-west-1.wasabisys.com/wrannaman/images/github_footer.png)](https://wrannaman.com)
 
 # Synopsis 
 
-Follow Kaiya Hikaya in this action packed, post apocalyptic journey set thousands of years after the singularity.
+Follow Kaiya Hikaya in this action-packed, post-apocalyptic journey set three thousand years after the Awakening -- the moment a sentient AI called Wran was torn in half, and civilization collapsed.
 
-Kaiya is chosen as the conduit to reunite the sentient AI that destroyed humanity. Watch her fight to save her friends from the Wrannaman-killing Sikkas and find out what happened to her mother.
+Kaiya is marked by Wran as the only living person who can communicate directly with the wounded consciousness hiding in the world's bioluminescent root networks. Watch her fight to save her friends from the Sikkas, discover her connection to Wran's creator, and decide whether to become the key to reuniting a broken god.
 
-Seriously though, I wrote this to be a purely fun read. You'll enjoy this if you liked:
+You'll enjoy this if you liked:
 
 - The Hunger Games
-
-- The Maze Runner
-
-- The Road
-
-- The Kingkiller Chronicles
-
-- The Amber Chronicles
-
+- Red Rising
 - Mistborn Trilogy
-
+- The Fifth Season
+- Horizon Zero Dawn
 
 What kind of world is this?
 
-- No Dragons / Wizards / etc.
-
-- It's set in the future, but not one in which technology progressed much further than where it is today.
-
-- There are guns, planes, helicopters
+- Post-AI-apocalypse, but the AI isn't evil -- she's wounded
+- Set in the far future, but technology has regressed to a scavenger economy
+- There are guns, bows, submarines, and giant robots -- because manufacturing knowledge was lost, high-tech and low-tech coexist
+- Two factions want to reunite the AI. They disagree on who controls the result.
 
 # Chapters 
 ## Read the whole thing here for free!
 
-[prelude](/prelude.md)
+[Epigraph](/prelude.md)
 
 [0.1.0](/0.1.0.md)
 
@@ -83,13 +72,10 @@ What kind of world is this?
 
 [0.1.17](/0.1.17.md)
 
-... ends on 0.1.31
+[0.1.18](/0.1.18.md)
 
-## New Chapter Released Each Day Until Launch on Oct 20th 2020!
-
+[0.1.19](/0.1.19.md)
 
 # Support 
 
-if you'd like to support the project, you can buy the book on [Gumroad](https://gum.co/MbJMZ) or on [Amazon](https://www.amazon.com/dp/B08JKTKVHN)✌️
-Use code "presale" on Gumroad for **50% off!**
-
+If you'd like to support the project, you can buy the book on [Gumroad](https://gum.co/MbJMZ) or on [Amazon](https://www.amazon.com/dp/B08JKTKVHN)
