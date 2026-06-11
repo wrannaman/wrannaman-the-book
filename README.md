@@ -36,45 +36,75 @@ What kind of world is this?
 
 [Epigraph](/prelude.md)
 
-[0.1.0](/0.1.0.md)
+[Chapter 1: War Games](/0.1.0.md)
 
-[0.1.1](/0.1.1.md)
+[Chapter 2: The Stone](/0.1.1.md)
 
-[0.1.2](/0.1.2.md)
+[Chapter 3: The Mark](/0.1.2.md)
 
-[0.1.3](/0.1.3.md)
+[Chapter 4: The Leaving of the Light](/0.1.3.md)
 
-[0.1.4](/0.1.4.md)
+[Interlude I (Wran)](/interlude-1.md)
 
-[0.1.5](/0.1.5.md)
+[Chapter 5: Taken Is Better Than Dead](/0.1.4.md)
 
-[0.1.6](/0.1.6.md)
+[Chapter 6: Sixteen Sparrows](/0.1.5.md)
 
-[0.1.7](/0.1.7.md)
+[Chapter 7: The Arc](/0.1.6.md)
 
-[0.1.8](/0.1.8.md)
+[Chapter 8: Dredge](/0.1.7.md)
 
-[0.1.9](/0.1.9.md)
+[Chapter 9: The Interview](/0.1.8.md)
 
-[0.1.10](/0.1.10.md)
+[Chapter 10: A Stick and Some String](/0.1.9.md)
 
-[0.1.11](/0.1.11.md)
+[Interlude II (Wran)](/interlude-2.md)
 
-[0.1.12](/0.1.12.md)
+[Chapter 11: Before You Were Born](/0.1.10.md)
 
-[0.1.13](/0.1.13.md)
+[Chapter 12: Red Sand](/0.1.11.md)
 
-[0.1.14](/0.1.14.md)
+[Chapter 13: The Dune](/0.1.12.md)
 
-[0.1.15](/0.1.15.md)
+[Chapter 14: The Controller's House](/0.1.13.md)
 
-[0.1.16](/0.1.16.md)
+[Chapter 15: King Sen](/0.1.14.md)
 
-[0.1.17](/0.1.17.md)
+[Chapter 16: The Dead Drop](/0.1.15.md)
 
-[0.1.18](/0.1.18.md)
+[Chapter 17: In the Name of Wran](/0.1.16.md)
 
-[0.1.19](/0.1.19.md)
+[Interlude III (Wran)](/interlude-3.md)
+
+[Chapter 18: The Net](/0.1.17.md)
+
+[Chapter 19: One Foot, Then the Other](/0.1.18.md)
+
+[Chapter 20: Somebody Else's Job](/0.1.19.md)
+
+[Chapter 21: The Night of Giants](/0.1.20.md)
+
+[Chapter 22: I Am Kaiya](/0.1.21.md)
+
+[Chapter 23: Fallen Giants](/0.1.22.md)
+
+[Interlude IV (Wran)](/interlude-4.md)
+
+[Chapter 24: The Seventeenth Sparrow](/0.1.23.md)
+
+[Chapter 25: Thirteen Minutes](/0.1.24.md)
+
+[Chapter 26: Welcome Home](/0.1.25.md)
+
+[Chapter 27: Better Hinges](/0.1.26.md)
+
+[Chapter 28: The Key Turns](/0.1.27.md)
+
+[Chapter 29: The Vault](/0.1.28.md)
+
+[Interlude V (Wran)](/interlude-5.md)
+
+[Chapter 30: Nineteen Days](/0.1.29.md)
 
 # Support 
 

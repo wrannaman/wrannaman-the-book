@@ -948,3 +948,65 @@ Honor, Creativity, Justice, Unity, Compassion, Excellence, Humility (0.1.5).
 ### The Drones at Imperial Facility
 - Drone swarms patrol facilities on randomized patterns (0.1.19).
 - Kit and Piper hacked the random number generator, replacing it with pseudo-random numbers they can predict (0.1.19).
+
+---
+
+# ADDENDUM — Growth Pass (June 2026)
+
+Manuscript is now 30 chapters + 5 Wran interludes + epigraph (~65.5K words). File map:
+0.1.0–0.1.29 = Chapters 1–30; interlude-1..5 between Chs 4/5, 10/11, 17/18, 23/24, 29/30.
+
+## New/changed characters
+- **Lark** — codename of Kaiya's mother. Wrannaman courier. Extraction 1 of 2 the night Kaiya
+  was born; ROUTE: HOME (the stronghold); FAILED — taken alive 400m from the water, carrying
+  unspecified cargo. Disposition unknown for 18 years. Never on-page in Book 1. (Ch 16)
+- **The Controller** — ran both extractions; calls Lark "my op, my failure, my debt." Left a
+  two-key breadcrumb trail (mountain waystation → sea station) for Eros + Feathers; gone
+  north "to finish the first extraction." Letter burned. Never found in Book 1. (Chs 16, 24)
+- **Brace** — King Sen Hybrid, demolition-arm prototype ("either her name or her advice").
+  Loses the arm in the border ambush (blows release bolts), saves a kid, survives. (Chs 15, 17)
+- **Tam** — old Wrannaman archivist (the educational-video man), runs the moon-pool interface
+  lab. (Chs 26, 27)
+- **Joss** — young lab tech, afraid of Kaiya. (Ch 27)
+- **Sela (6) and Joren (15)** — Dredge's children. Sela's drawing ("two inaccuracies") pinned
+  on his map wall. Joren wants to enlist; the mod "doesn't hurt. It simply never comes out."
+  Wife unnamed, reads his plate-cleaning. (Chs 20, 29)
+- **Mishu** — expanded: island game referee, lead war-dancer, runs the desert language school
+  (Brig taught him "brig" = water; the untranslated "elder greeting" at 4% confidence),
+  sling lessons, names the stars the night before he dies. (Chs 11, 12, 13)
+- **Citizen** — Feathers's rented mule. (Chs 16, 18, 24)
+
+## New locations/tech
+- **Wrannaman waystations** — two-key locks (the Controller "never trusted one of anything");
+  lichen-grown insignia; trickle-charged by network veins ("station-glow"); mountain station
+  east of the Arc, sea station on stilts in kelp shallows with a fed sparrow cage and shop.
+- **The vault (Imperial City)** — deep gallery; the broken half's output rendered as a
+  waterfall of arithmetic; the original Berkeley racks preserved (asset goes catatonic if
+  they're unpowered); interface throne. First unprompted language in 3,000 years: `WHERE IS
+  SHE` (Ch 29).
+- **Moon-pool interface lab** (stronghold) — photometers on network threads; established
+  draw mechanics: routing/switching, latency rises with distance, every draw dims local
+  threads ("every watt has an address").
+
+## New canon rules
+- **Kaiya's control technique:** the Drop (emptying) ≠ control. Control = "the workbench" —
+  draw like solder, small and steady. Grief/rage are "bad hinges." Progress: lamp 9 sec →
+  30 sec → drive motor → held-at-zero during combat (Ch 27).
+- **Wran's economy:** the forest surge cost ~1,000 miles of darkened river; the Lillian
+  vision is affordable only in the forest; she goes quiet (refilling) at the stronghold.
+- **The shelf:** Kaiya's deferral mechanism for kills, built in the water after the ship
+  sinking (Ch 10), reused in the Giant fight (Ch 23).
+- **Both halves' activity rising together since mid-winter** (Controller's letter, vault
+  technicians, Sikka instruments) with no known channel.
+- **The nineteen days:** the broken half leaves the palace for the northern mountain vaults,
+  six-day transit by river and rail through one unavoidable gorge, Dredge in personal
+  command; both sides knowingly choose the engagement ("the trap will be made of facts" /
+  "they have forgotten what the ground is"). Mission objective: not capture — contact.
+  One minute. Book 2 opens here.
+- **Timeline of Book 1:** ~3.5 weeks from the Y attack to departure north.
+
+## Standing contradictions resolved this pass
+- Ayala's impersonation vs fleet-wide biometrics → manifest bureaucracy + sealed intake file.
+- The stone's fate after the ship sank → evacuated first to the support vessel (Ch 9).
+- Wellington's wife/daughter at his departure → "divided the labor of fear" (Ch 5).
+- Sparrow payoff → sent on-page (Ch 24), received (Ch 28), "days overdue."

@@ -1,0 +1,8 @@
+# No third-party Python packages required — the builder uses only the stdlib.
+#
+# System dependencies (install separately):
+#   ffmpeg + ffprobe   (brew install ffmpeg)   — audio FX, concat, M4B mux
+#   Python 3.9+
+#
+# Service:
+#   ElevenLabs API key in env ELEVENLABS_API_KEY (or audiobook/.env)

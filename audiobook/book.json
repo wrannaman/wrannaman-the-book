@@ -1,0 +1,32 @@
+{
+  "title": "Wrannaman",
+  "author": "Andrew Pierno",
+  "narrator": "AI Cast (ElevenLabs)",
+  "genre": "Science Fiction",
+  "year": 2026,
+  "description": "Three thousand years after the Awakening tore a sentient AI in half, Kaiya Hikaya is the only living person who can speak to the wounded god hiding in the world's roots.",
+  "speak_chapter_titles": true,
+  "chapters": [
+    { "id": "prelude", "source": "../prelude.md",  "title": "Epigraph",    "say": "Epigraph" },
+    { "id": "0.1.0",   "source": "../0.1.0.md",    "title": "Chapter 1",   "say": "Chapter One" },
+    { "id": "0.1.1",   "source": "../0.1.1.md",    "title": "Chapter 2",   "say": "Chapter Two" },
+    { "id": "0.1.2",   "source": "../0.1.2.md",    "title": "Chapter 3",   "say": "Chapter Three" },
+    { "id": "0.1.3",   "source": "../0.1.3.md",    "title": "Chapter 4",   "say": "Chapter Four" },
+    { "id": "0.1.4",   "source": "../0.1.4.md",    "title": "Chapter 5",   "say": "Chapter Five" },
+    { "id": "0.1.5",   "source": "../0.1.5.md",    "title": "Chapter 6",   "say": "Chapter Six" },
+    { "id": "0.1.6",   "source": "../0.1.6.md",    "title": "Chapter 7",   "say": "Chapter Seven" },
+    { "id": "0.1.7",   "source": "../0.1.7.md",    "title": "Chapter 8",   "say": "Chapter Eight" },
+    { "id": "0.1.8",   "source": "../0.1.8.md",    "title": "Chapter 9",   "say": "Chapter Nine" },
+    { "id": "0.1.9",   "source": "../0.1.9.md",    "title": "Chapter 10",  "say": "Chapter Ten" },
+    { "id": "0.1.10",  "source": "../0.1.10.md",   "title": "Chapter 11",  "say": "Chapter Eleven" },
+    { "id": "0.1.11",  "source": "../0.1.11.md",   "title": "Chapter 12",  "say": "Chapter Twelve" },
+    { "id": "0.1.12",  "source": "../0.1.12.md",   "title": "Chapter 13",  "say": "Chapter Thirteen" },
+    { "id": "0.1.13",  "source": "../0.1.13.md",   "title": "Chapter 14",  "say": "Chapter Fourteen" },
+    { "id": "0.1.14",  "source": "../0.1.14.md",   "title": "Chapter 15",  "say": "Chapter Fifteen" },
+    { "id": "0.1.15",  "source": "../0.1.15.md",   "title": "Chapter 16",  "say": "Chapter Sixteen" },
+    { "id": "0.1.16",  "source": "../0.1.16.md",   "title": "Chapter 17",  "say": "Chapter Seventeen" },
+    { "id": "0.1.17",  "source": "../0.1.17.md",   "title": "Chapter 18",  "say": "Chapter Eighteen" },
+    { "id": "0.1.18",  "source": "../0.1.18.md",   "title": "Chapter 19",  "say": "Chapter Nineteen" },
+    { "id": "0.1.19",  "source": "../0.1.19.md",   "title": "Chapter 20",  "say": "Chapter Twenty" }
+  ]
+}

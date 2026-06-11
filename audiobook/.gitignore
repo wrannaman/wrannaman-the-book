@@ -1,0 +1,6 @@
+build/
+.env
+cover.jpg
+*.m4b
+*.m4a
+__pycache__/

@@ -1,0 +1,8 @@
+# Secrets — never commit
+.env
+.env.*
+*.key
+
+# Audiobook build artifacts
+audiobook/build/
+audiobook/cover.jpg
